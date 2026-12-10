@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Ganesh Nadagouda, a second-year B.Tech Computer Science and Engineering (AI & ML) student at REVA University."
+    />
+    <meta name="theme-color" content="#07090f" />
+    <title>Ganesh Nadagouda — Second-Year CSE (AI &amp; ML) Student | Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Go to top of page">
+          <span class="brand-mark" aria-hidden="true" data-brand-initials>GN</span>
+          <span class="brand-text" data-brand-name>Ganesh Nadagouda</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation menu"
+          data-nav-toggle
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation" data-nav-menu>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#education">Education</a></li>
+            <li><a class="nav-link" href="#certifications">Certifications</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero Section -->
+      <section class="hero section" aria-labelledby="hero-heading">
+        <div class="hero-ambient" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="status-pill" data-hero-status>
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>REVA University • Second Year</span>
+            </p>
+            <h1 class="hero-title" id="hero-heading" data-hero-heading>
+              Ganesh Nadagouda
+            </h1>
+            <p class="hero-role" data-hero-role>
+              Second-Year CSE (AI &amp; ML) Student
+            </p>
+            <p class="hero-intro" data-hero-intro>
+              Pursuing a B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning) at REVA University.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects" data-hero-primary>View Projects</a>
+              <a class="btn btn-secondary" href="#contact" data-hero-secondary>Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Interactive 3D geometric centerpiece">
+            <div class="scene-shell" data-scene-shell>
+              <canvas class="scene-canvas" data-scene-canvas aria-hidden="true"></canvas>
+
+              <!-- Graceful static fallback if WebGL is unavailable or reduced motion is enabled -->
+              <div class="scene-fallback" data-scene-fallback aria-hidden="true">
+                <svg class="fallback-svg" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+                      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.2" />
+                      <stop offset="100%" stop-color="#07090f" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="wireStroke" x1="40" y1="40" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#67e8f9" />
+                      <stop offset="100%" stop-color="#818cf8" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="160" cy="160" r="132" fill="url(#coreGlow)" />
+                  <circle cx="160" cy="160" r="118" stroke="rgba(148,163,184,0.22)" stroke-dasharray="4 6" />
+                  <polygon
+                    points="160,46 258,103 258,217 160,274 62,217 62,103"
+                    stroke="url(#wireStroke)"
+                    stroke-width="1.75"
+                  />
+                  <polygon
+                    points="160,46 258,217 62,217"
+                    stroke="rgba(165,180,252,0.55)"
+                    stroke-width="1.25"
+                  />
+                  <polygon
+                    points="160,274 258,103 62,103"
+                    stroke="rgba(103,232,249,0.55)"
+                    stroke-width="1.25"
+                  />
+                  <circle cx="160" cy="160" r="34" fill="rgba(99,102,241,0.22)" stroke="#67e8f9" stroke-width="1.5" />
+                </svg>
+              </div>
+              <p class="scene-caption" data-scene-caption>Interactive 3D wireframe</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About & Skills Section -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-eyebrow" data-about-eyebrow>About &amp; Skills</p>
+            <h2 class="section-title" id="about-heading" data-about-title>
+              Second-Year CSE (AI &amp; ML) Student
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-bio card reveal" data-about-bio></div>
+            <div class="about-skills card reveal" data-about-skills></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Education Section -->
+      <section class="section" id="education" aria-labelledby="education-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-eyebrow" data-education-eyebrow>Education</p>
+            <h2 class="section-title" id="education-heading" data-education-title>
+              Education
+            </h2>
+            <p class="section-subtitle" data-education-subtitle></p>
+          </div>
+
+          <ol class="timeline" data-education-list></ol>
+        </div>
+      </section>
+
+      <!-- 4. Certifications Section -->
+      <section class="section" id="certifications" aria-labelledby="certifications-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-eyebrow" data-certifications-eyebrow>Certifications</p>
+            <h2 class="section-title" id="certifications-heading" data-certifications-title>
+              Certifications
+            </h2>
+            <p class="section-subtitle" data-certifications-subtitle></p>
+          </div>
+
+          <ul class="certifications-grid" data-certifications-list></ul>
+        </div>
+      </section>
+
+      <!-- 5. Projects Section -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-eyebrow" data-projects-eyebrow>Projects</p>
+            <h2 class="section-title" id="projects-heading" data-projects-title>Projects</h2>
+            <p class="section-subtitle" data-projects-subtitle></p>
+          </div>
+
+          <div class="projects-grid" data-projects-grid></div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-card card reveal">
+            <div class="contact-copy">
+              <p class="section-eyebrow" data-contact-eyebrow>Contact</p>
+              <h2 class="section-title" id="contact-heading" data-contact-title>
+                Get in Touch
+              </h2>
+              <p class="contact-description" data-contact-description></p>
+            </div>
+
+            <div class="contact-actions">
+              <div class="email-row">
+                <a class="btn btn-primary" href="mailto:ganeshnadgouda143@gmail.com" data-contact-email-link>
+                  ganeshnadgouda143@gmail.com
+                </a>
+                <button
+                  class="btn btn-secondary"
+                  type="button"
+                  data-copy-email
+                  aria-label="Copy email address to clipboard"
+                >
+                  Copy Email
+                </button>
+              </div>
+              <div class="contact-meta-row">
+                <a class="phone-link" href="tel:8073464816" data-contact-phone-link>
+                  Phone: 8073464816
+                </a>
+              </div>
+              <p class="copy-feedback" role="status" aria-live="polite" data-copy-feedback></p>
+
+              <ul class="social-list" aria-label="Social links" data-social-list></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy" data-footer-copy></p>
+        <a class="footer-top" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
